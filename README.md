@@ -4,7 +4,7 @@ How do you count an order once when it contains several products? And how do you
 
 I built a Power BI model for a fictional e-commerce business around these questions. I used **Power Query** to clean and transform the source tables, **Power BI Model View** to define relationships, and **DAX** to calculate measures at the right level of detail. Two report pages demonstrate how the model responds to filters.
 
-[Explore the Power BI file](PowerBI/Ecommerce_Data_Model.pbix) · [View DAX measures](docs/measures.md)
+[Explore the Power BI file](Ecommerce_Data_Model.pbix) · [View DAX measures](docs/measures.md)
 
 ## Model architecture
 
