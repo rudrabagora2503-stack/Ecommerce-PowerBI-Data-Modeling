@@ -10,7 +10,7 @@ I built a Power BI model for a fictional e-commerce business around these questi
 
 The model uses star schema principles across **six fact tables and six dimensions**. Separate fact tables preserve the detail of each business process. Shared dimensions let a product selection filter both order lines and inventory without joining those facts directly.
 
-[![E-commerce model with fact tables in blue, dimensions in green and supporting tables in purple](docs/model.svg)](docs/model.svg)
+[![E-commerce model with fact tables in blue, dimensions in green and supporting tables in purple](docs/model.svg)](docs/model.png)
 
 The diagram shows selected fields and relationship paths from a development snapshot. Open it to zoom in. The measures and security tables are supporting objects and are excluded from the twelve business tables.
 
@@ -72,6 +72,12 @@ Product revenue and profitability, repeat purchasing and customer-level order su
 - The model snapshot shows a disconnected sales target table. The report excludes target achievement comparisons.
 - A blank product category appeared during testing. Missing category labels and unmatched product keys still need investigation.
 
-## Author
+**Author**
 
-[Rudra](https://github.com/rudrabagora2503-stack) · BS in Data Science and AI, IIT Jodhpur
+**Rudra Bagora**  
+BS in Data Science and Artificial Intelligence  
+Indian Institute of Technology Jodhpur
+
+Interested in Data Analytics, Machine Learning, Data Science and Quantitative Finance.
+
+[GitHub](https://github.com/rudrabagora2503-stack)
