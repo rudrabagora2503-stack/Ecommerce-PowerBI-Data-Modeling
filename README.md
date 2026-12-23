@@ -10,7 +10,7 @@ I built a Power BI model for a fictional e-commerce business around these questi
 
 The model uses star schema principles across **six fact tables and six dimensions**. Separate fact tables preserve the detail of each business process. Shared dimensions let a product selection filter both order lines and inventory without joining those facts directly.
 
-[![E-commerce model with fact tables in blue, dimensions in green and supporting tables in purple](docs/model.svg)](docs/model.png)
+[![E-commerce model with fact tables, dimensions and supporting tables](docs/model.svg)](docs/model.png)
 
 The diagram shows selected fields and relationship paths from a development snapshot. Open it to zoom in. The measures and security tables are supporting objects and are excluded from the twelve business tables.
 
